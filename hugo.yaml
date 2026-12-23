@@ -3,6 +3,8 @@ languageCode: en-us
 theme: hugo-theme-stack
 title: Example Site
 copyright: OysTrBear
+# 站点时区：否则 GitHub Actions（UTC）会把北京时间的“今天”误判为未来日期而跳过文章
+timeZone: Asia/Shanghai
 
 # Theme i18n support
 # Available values: ar, bn, ca, de, el, en, es, fr, hu, id, it, ja, ko, nl, pt-br, th, uk, zh-cn, zh-hk, zh-tw
